@@ -28,5 +28,10 @@
         "ativa": false,
         "expira_em": "2054-04-04T16:44:14.543854",
         "dono": "caio"
+    },
+    "KMTF-U4SC-G3D2-KK7I": {
+        "ativa": true,
+        "expira_em": "2054-05-01T10:13:59.644078",
+        "dono": "cyclone"
     }
 }
